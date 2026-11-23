@@ -80,7 +80,7 @@
 
   <line x1="628" y1="72" x2="628" y2="264" stroke="#FFFFFF14" stroke-width="1"/>
   <text x="660" y="76" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="12.5" fill="#94A3B8">contributions by month</text>
-  <text x="1152" y="76" text-anchor="end" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="12.5" fill="#00F5D4">104 total</text>
+  <text x="1152" y="76" text-anchor="end" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="12.5" fill="#00F5D4">105 total</text>
   <line x1="660" y1="246.5" x2="1152" y2="246.5" stroke="#FFFFFF14" stroke-width="1"/>
     <rect x="667.38" y="243.06" width="26.24" height="2.94" rx="2.5" fill="url(#barG)"/>
     <text x="680.5" y="264" text-anchor="middle" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" fill="#64748B">Dec</text>
@@ -104,6 +104,6 @@
     <text x="1049.5" y="264" text-anchor="middle" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" fill="#64748B">Sep</text>
     <rect x="1077.38" y="246" width="26.24" height="1.5" rx="2.5" fill="url(#barG)"/>
     <text x="1090.5" y="264" text-anchor="middle" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" fill="#64748B">Oct</text>
-    <rect x="1118.38" y="246" width="26.24" height="1.5" rx="2.5" fill="url(#barG)"/>
+    <rect x="1118.38" y="243.06" width="26.24" height="2.94" rx="2.5" fill="url(#barG)"/>
     <text x="1131.5" y="264" text-anchor="middle" font-family="'SFMono-Regular',Consolas,Menlo,monospace" font-size="10.5" fill="#64748B">Nov</text>
 </svg>
